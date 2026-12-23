@@ -11,12 +11,19 @@ I'm also building Hyperion, a platform built to automate individual tax returns 
 
 <p>
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SeerStaffing/SeerStaffing/contributions/contributions-dark.svg">
+  <img src="https://raw.githubusercontent.com/SeerStaffing/SeerStaffing/contributions/contributions-light.svg" width="100%" alt="Joshua Army's GitHub contribution graph for the past year. Nearly all of the work is in private repositories.">
+</picture>
+</p>
+
+<sub>Redrawn every night from GitHub's data. The live version is further down this page.</sub>
+
+<p>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SeerStaffing/SeerStaffing/stats/profile-dark.svg">
   <img src="https://raw.githubusercontent.com/SeerStaffing/SeerStaffing/stats/profile-light.svg" width="100%" alt="Hyperion totals counted from the private repository: commits, merged pull requests, automated tests and CI pipeline runs">
 </picture>
 </p>
-
-Nearly all of my work is in private repositories. GitHub's contribution graph, further down this page, counts all of it.
 
 ### In production
 
