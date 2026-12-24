@@ -41,8 +41,17 @@ I'm also building Hyperion, a platform built to automate individual tax returns 
       <br>End-to-end tax automation, and the platform behind TaxHound. See the rules it's designed around and the CI/CD pipeline behind every change.
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/SeerStaffing/quantshed-showcase"><img src="assets/quant-shed.png" alt="Quant Shed's models page, showing which years a model learns from, practices on, and never sees until the sealed test"></a>
+      <br><b><a href="https://github.com/SeerStaffing/quantshed-showcase">Quant Shed</a></b>
+      <br>A workshop for trading models, built to tell skill from luck. AI assistants can write and test models through MCP, but only a person can approve the final sealed test.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
       <a href="https://seerstaffing.github.io/area-recon/"><img src="assets/area-recon.png" alt="Area Recon map of the United States shaded by fiber availability and violent crime"></a>
-      <br><b><a href="https://github.com/SeerStaffing/area-recon">Area Recon</a></b>
+    </td>
+    <td valign="top">
+      <b><a href="https://github.com/SeerStaffing/area-recon">Area Recon</a></b>
       <br>An interactive US map of fiber internet, violent crime and terrain, searchable by address. <a href="https://seerstaffing.github.io/area-recon/">Open the live map</a>.
     </td>
   </tr>
