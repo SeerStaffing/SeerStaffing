@@ -48,4 +48,4 @@ I also build AI systems with real limits on what the AI can do. **Hyperion** is 
   </tr>
 </table>
 
-Tanium Certified Operator (2026) · [seerstaffing.org](https://seerstaffing.org) · [joshuaarmy@seerstaffing.org](mailto:joshuaarmy@seerstaffing.org)
+Tanium Certified Operator (2026) · [LinkedIn](https://www.linkedin.com/in/joshuaarmy) · [seerstaffing.org](https://seerstaffing.org) · [joshuaarmy@seerstaffing.org](mailto:joshuaarmy@seerstaffing.org)
