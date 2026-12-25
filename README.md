@@ -1,7 +1,7 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Joshua Army. Production systems other people call impossible to change. Infrastructure and identity engineer, Massachusetts.">
+  <img src="assets/banner-light.svg" width="100%" alt="Joshua Army, infrastructure and identity engineer. The Seer Staffing globe rising over misty hills.">
 </picture>
 </p>
 
