@@ -7,7 +7,7 @@
 
 I work on large Microsoft environments: Windows Server, Active Directory, Entra ID and Tanium. I run [Seer Staffing](https://seerstaffing.org), an IT infrastructure consulting practice.
 
-I'm also building Hyperion, a platform built to automate individual tax returns end to end, from the documents a client uploads to a finished return ready for a professional's signature. It's designed around the privacy and security rules that protect taxpayers.
+I also build AI systems with real limits on what the AI can do. **Hyperion** is built to automate individual tax returns end to end, up to a professional's signature. **Quant Shed** lets AI assistants write and test trading models, but only a person can approve the final test. I direct both builds, working with AI coding agents.
 
 <p>
 <picture>
